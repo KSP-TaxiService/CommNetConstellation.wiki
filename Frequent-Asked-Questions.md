@@ -1,6 +1,6 @@
 * What happens if you install the CommNet Constellation mod on your existing save?
  
- All existing vessels did not initially have radio frequencies yet so they would have the public frequency temporarily **but** would not save it. You need to visit each vessel and edit its radio frequency so that this frequency will be saved persistently.
+ For the first time, all of your existing vessels will be "upgraded" to have Constellation module and related data.
 
 * What happens if you install the CommNet Constellation mod and start a new game?
 
