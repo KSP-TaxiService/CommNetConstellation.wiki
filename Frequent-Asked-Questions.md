@@ -1,3 +1,7 @@
+* Is this mod compatible with the RemoteTech mod?
+
+    No, they are not. RemoteTech disables KSP's CommNet and runs its own infrastructure but this mod depends on CommNet to operate.
+
 * What happens if you install the CommNet Constellation mod on your existing save?
  
     For the first time, all of your existing vessels will be "upgraded" to have Constellation module and related data.
